@@ -1,0 +1,26 @@
+{
+  "tickets": [],
+  "notifications": [
+    {
+      "id": "83271bb8-7a40-4636-b036-e50c393c1205",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema 1",
+      "status": "pending",
+      "ticketId": "705496cf-697e-48e0-af3a-3d3e3f643b37"
+    },
+    {
+      "id": "edebc630-7b24-4a2c-8c9e-b61433f07baf",
+      "type": "email",
+      "message": "El ticket 705496cf-697e-48e0-af3a-3d3e3f643b37 fue asignado a Kenedy Ramos",
+      "status": "pending",
+      "ticketId": "705496cf-697e-48e0-af3a-3d3e3f643b37"
+    },
+    {
+      "id": "86000dd1-7ca4-4e71-b77e-c35944e37d37",
+      "type": "push",
+      "message": "El ticket 705496cf-697e-48e0-af3a-3d3e3f643b37 cambió a asignado",
+      "status": "pending",
+      "ticketId": "705496cf-697e-48e0-af3a-3d3e3f643b37"
+    }
+  ]
+}
